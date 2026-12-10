@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumina Dental Care — Modern, Pain-Free Dentistry</title>
+  <meta name="description" content="Exceptional dental care with a genuinely gentle touch. Book your visit at Lumina Dental Care." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Lumina Dental Care home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 3.5C5 3.5 3.5 5.2 3.5 7.5c0 2.7 1.2 4.4 1.7 7.2.4 2.3.8 5.8 2.4 5.8 1.2 0 1.6-2.5 2.4-4.2.5-1 1.2-1.5 2-1.5s1.5.5 2 1.5c.8 1.7 1.2 4.2 2.4 4.2 1.6 0 2-3.5 2.4-5.8.5-2.8 1.7-4.5 1.7-7.2 0-2.3-1.5-4-3.5-4-1.5 0-2.6.8-3.5 1.3-.9.5-2.1.5-3 0C9.6 4.3 8.5 3.5 7 3.5Z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">lumina</span>
+          <span class="brand-sub">DENTAL CARE</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About us</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-nav">Book Appointment</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="container mobile-nav-inner">
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#about" class="mobile-link">About us</a>
+        <a href="#doctors" class="mobile-link">Doctors</a>
+        <a href="#testimonials" class="mobile-link">Testimonials</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#contact" class="btn btn-primary mobile-cta">Book Appointment</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-pill reveal" data-reveal="fade-up">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+            <span>A LITTLE CARE. A LIFETIME OF SMILES.</span>
+          </div>
+
+          <h1 class="hero-title reveal" data-reveal="fade-up" data-delay="80">
+            Modern, pain-free dentistry for your brightest smile.
+          </h1>
+
+          <p class="hero-subtitle reveal" data-reveal="fade-up" data-delay="160">
+            Exceptional dental care. A genuinely gentle touch. Feel at home with a team that puts your comfort—and your smile—first.
+          </p>
+
+          <div class="hero-ctas reveal" data-reveal="fade-up" data-delay="220">
+            <a href="#contact" class="btn btn-primary">Book Your Visit</a>
+            <a href="#services" class="btn btn-secondary">Explore Services</a>
+          </div>
+
+          <div class="hero-stats reveal" data-reveal="fade-up" data-delay="280">
+            <div class="hero-stat">
+              <div class="hero-stat-value">4.9 / 5</div>
+              <div class="hero-stat-label">Google rating · sample</div>
+            </div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">15+ years</div>
+              <div class="hero-stat-label">Of caring for smiles</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media reveal" data-reveal="fade-left" data-delay="120">
+          <div class="hero-image-wrap">
+            <img src="assets/images/hero-dentist.jpg" alt="Smiling female dentist consulting warmly with a patient in a bright modern clinic" class="hero-image" />
+            <div class="floating-slot-card">
+              <div class="slot-card-header">
+                <span class="slot-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                    <line x1="16" y1="2" x2="16" y2="6"/>
+                    <line x1="8" y1="2" x2="8" y2="6"/>
+                    <line x1="3" y1="10" x2="21" y2="10"/>
+                    <path d="m9 16 2 2 4-4"/>
+                  </svg>
+                </span>
+                <div>
+                  <h2 class="slot-card-title">Your next smile starts here</h2>
+                  <p class="slot-card-sub">Sample openings · Mon–Sat</p>
+                </div>
+              </div>
+              <div class="slot-pills">
+                <button type="button" class="slot-pill" data-slot="Morning · 9 AM–12 PM">9:00 AM</button>
+                <button type="button" class="slot-pill" data-slot="Morning · 9 AM–12 PM">11:30 AM</button>
+                <button type="button" class="slot-pill" data-slot="Evening · 4 PM–7 PM">4:00 PM</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Bar -->
+      <div class="trust-bar">
+        <div class="container trust-grid">
+          <div class="trust-item reveal" data-reveal="fade-up" data-delay="0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+            <span>Gentle, patient-first care</span>
+          </div>
+          <div class="trust-item reveal" data-reveal="fade-up" data-delay="80">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2"/>
+              <path d="M17 3h2a2 2 0 0 1 2 2v2"/>
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2"/>
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+            <span>Modern dental technology</span>
+          </div>
+          <div class="trust-item reveal" data-reveal="fade-up" data-delay="160">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+            </svg>
+            <span>All ages. Always welcome.</span>
+          </div>
+          <div class="trust-item reveal" data-reveal="fade-up" data-delay="240">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+              <path d="m9 16 2 2 4-4"/>
+            </svg>
+            <span>Flexible appointments</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-white" id="services">
+      <div class="container">
+        <div class="section-header reveal" data-reveal="fade-up">
+          <span class="section-eyebrow">CARE FOR EVERY SMILE</span>
+          <h2 class="section-title">Your smile. Our specialty.</h2>
+          <p class="section-subtitle">
+            From your first checkup to a complete smile transformation, great care starts with listening.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal" data-reveal="fade-up" data-delay="0">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 3.5C5 3.5 3.5 5.2 3.5 7.5c0 2.7 1.2 4.4 1.7 7.2.4 2.3.8 5.8 2.4 5.8 1.2 0 1.6-2.5 2.4-4.2.5-1 1.2-1.5 2-1.5s1.5.5 2 1.5c.8 1.7 1.2 4.2 2.4 4.2 1.6 0 2-3.5 2.4-5.8.5-2.8 1.7-4.5 1.7-7.2 0-2.3-1.5-4-3.5-4-1.5 0-2.6.8-3.5 1.3-.9.5-2.1.5-3 0C9.6 4.3 8.5 3.5 7 3.5Z"/>
+              </svg>
+            </div>
+            <h3>General Checkups</h3>
+            <p>A healthy foundation with thorough exams, gentle cleanings, and preventive care.</p>
+            <button type="button" class="card-link" data-service="General Checkups">
+              Learn more <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card reveal" data-reveal="fade-up" data-delay="80">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+                <path d="M5 3v4"/>
+                <path d="M19 17v4"/>
+                <path d="M3 5h4"/>
+                <path d="M17 19h4"/>
+              </svg>
+            </div>
+            <h3>Cosmetic Dentistry</h3>
+            <p>Thoughtful, natural-looking enhancements that help you smile with confidence.</p>
+            <button type="button" class="card-link" data-service="Cosmetic Dentistry">
+              Learn more <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card reveal" data-reveal="fade-up" data-delay="160">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 7V5a2 2 0 0 1 2-2h2"/>
+                <path d="M17 3h2a2 2 0 0 1 2 2v2"/>
+                <path d="M21 17v2a2 2 0 0 1-2 2h-2"/>
+                <path d="M7 21H5a2 2 0 0 1-2-2v-2"/>
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M10 13.5c.6.5 1.3.8 2 .8s1.4-.3 2-.8"/>
+              </svg>
+            </div>
+            <h3>Invisalign &amp; Orthodontics</h3>
+            <p>A straighter smile with clear aligners and treatment tailored to your life.</p>
+            <button type="button" class="card-link" data-service="Invisalign & Orthodontics">
+              Learn more <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card reveal" data-reveal="fade-up" data-delay="0">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M12 8v8"/>
+                <path d="M8 12h8"/>
+              </svg>
+            </div>
+            <h3>Dental Implants</h3>
+            <p>Restore comfort and confidence with lasting solutions for missing teeth.</p>
+            <button type="button" class="card-link" data-service="Dental Implants">
+              Learn more <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card reveal" data-reveal="fade-up" data-delay="80">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v4"/>
+                <path d="m16.2 7.8 2.9-2.9"/>
+                <path d="M18 12h4"/>
+                <path d="m16.2 16.2 2.9 2.9"/>
+                <path d="M12 18v4"/>
+                <path d="m4.9 19.1 2.9-2.9"/>
+                <path d="M2 12h4"/>
+                <path d="m4.9 4.9 2.9 2.9"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3>Teeth Whitening</h3>
+            <p>Brighten your smile safely with professional, personalized whitening.</p>
+            <button type="button" class="card-link" data-service="Teeth Whitening">
+              Learn more <span aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-card reveal" data-reveal="fade-up" data-delay="160">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12h6"/>
+                <path d="M12 9v6"/>
+                <path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Z"/>
+              </svg>
+            </div>
+            <h3>Emergency Care</h3>
+            <p>Prompt, compassionate support when your smile needs attention most.</p>
+            <button type="button" class="card-link" data-service="Emergency Care">
+              Learn more <span aria-hidden="true">→</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Difference Section -->
+    <section class="section section-tinted" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal" data-reveal="fade-right">
+          <img src="assets/images/clinic-interior.jpg" alt="Sunlit modern dental operatory with mint cabinetry and 3D digital scanning monitor" class="about-image" />
+        </div>
+
+        <div class="about-content">
+          <div class="reveal" data-reveal="fade-up">
+            <span class="section-eyebrow">THE LUMINA DIFFERENCE</span>
+            <h2 class="section-title">Less worry. More reasons to smile.</h2>
+            <p class="section-subtitle">
+              We're changing the way a dental visit feels—with thoughtful technology and a human touch.
+            </p>
+          </div>
+
+          <ul class="difference-list">
+            <li class="difference-item reveal" data-reveal="fade-up" data-delay="80">
+              <span class="diff-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                </svg>
+              </span>
+              <div>
+                <h3>Gentle by design</h3>
+                <p>Laser-assisted options and a comfort-first approach.</p>
+              </div>
+            </li>
+
+            <li class="difference-item reveal" data-reveal="fade-up" data-delay="160">
+              <span class="diff-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 7V5a2 2 0 0 1 2-2h2"/>
+                  <path d="M17 3h2a2 2 0 0 1 2 2v2"/>
+                  <path d="M21 17v2a2 2 0 0 1-2 2h-2"/>
+                  <path d="M7 21H5a2 2 0 0 1-2-2v-2"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </span>
+              <div>
+                <h3>Clarity at every step</h3>
+                <p>3D digital scanning for precise, personalized treatment.</p>
+              </div>
+            </li>
+
+            <li class="difference-item reveal" data-reveal="fade-up" data-delay="240">
+              <span class="diff-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </span>
+              <div>
+                <h3>No surprises. Just honest care.</h3>
+                <p>Clear treatment plans and transparent pricing.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="about-stats reveal" data-reveal="fade-up" data-delay="300">
+            <div class="about-stat">
+              <div class="about-stat-value"><span class="counter" data-target="5000" data-suffix="+">0</span></div>
+              <div class="about-stat-label">Happy patients</div>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat-value"><span class="counter" data-target="99" data-suffix="%">0</span></div>
+              <div class="about-stat-label">Comfort satisfaction</div>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat-value"><span class="counter" data-target="12" data-suffix="+">0</span></div>
+              <div class="about-stat-label">Specialists</div>
+            </div>
+          </div>
+          <p class="section-footnote reveal" data-reveal="fade-up" data-delay="340">
+            Illustrative clinic statistics; replace with verified figures.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors / Team Section -->
+    <section class="section section-white" id="doctors">
+      <div class="container">
+        <div class="section-header reveal" data-reveal="fade-up">
+          <span class="section-eyebrow">GOOD HANDS. KIND HEARTS.</span>
+          <h2 class="section-title">Meet the people behind your smile.</h2>
+          <p class="section-subtitle">
+            Clinical expertise meets genuine care. Get to know your smile team.
+          </p>
+        </div>
+
+        <div class="doctors-grid">
+          <article class="doctor-card reveal" data-reveal="fade-up" data-delay="0">
+            <div class="doctor-photo-wrap">
+              <img src="assets/images/doctor-maya.jpg" alt="Dr. Maya Patel, Lead Dentist" class="doctor-photo" />
+            </div>
+            <div class="doctor-info">
+              <h3>Dr. Maya Patel</h3>
+              <p class="doctor-cred">BDS, MDS · Lead Dentist</p>
+              <p class="doctor-spec">General &amp; Cosmetic Dentistry</p>
+              <button type="button" class="doctor-cta" data-doctor="Dr. Maya Patel">Request a visit</button>
+            </div>
+          </article>
+
+          <article class="doctor-card reveal" data-reveal="fade-up" data-delay="100">
+            <div class="doctor-photo-wrap">
+              <img src="assets/images/doctor-james.jpg" alt="Dr. James Wilson, Orthodontist" class="doctor-photo" />
+            </div>
+            <div class="doctor-info">
+              <h3>Dr. James Wilson</h3>
+              <p class="doctor-cred">DDS, MS · Orthodontist</p>
+              <p class="doctor-spec">Invisalign &amp; Orthodontics</p>
+              <button type="button" class="doctor-cta" data-doctor="Dr. James Wilson">Request a visit</button>
+            </div>
+          </article>
+
+          <article class="doctor-card reveal" data-reveal="fade-up" data-delay="200">
+            <div class="doctor-photo-wrap">
+              <img src="assets/images/doctor-emily.jpg" alt="Dr. Emily Chen, Implant Specialist" class="doctor-photo" />
+            </div>
+            <div class="doctor-info">
+              <h3>Dr. Emily Chen</h3>
+              <p class="doctor-cred">DDS, MDS · Implant Specialist</p>
+              <p class="doctor-spec">Restorative &amp; Implant Dentistry</p>
+              <button type="button" class="doctor-cta" data-doctor="Dr. Emily Chen">Request a visit</button>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-footnote reveal" data-reveal="fade-up" data-delay="260">
+          Sample profiles and generated portraits shown for design purposes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section section-tinted" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal" data-reveal="fade-up">
+          <span class="section-eyebrow">SMILES THAT SAY IT ALL</span>
+          <h2 class="section-title">A little reassurance, from people like you.</h2>
+          <p class="section-subtitle">
+            A welcoming experience is just as important as a healthy smile.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal" data-reveal="fade-up" data-delay="0">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span>
+            </div>
+            <blockquote>
+              “I used to put off dental visits. The team explained everything and made me feel completely at ease.”
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>Sarah M.</strong>
+              <span>General checkup</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal" data-reveal="fade-up" data-delay="100">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span>
+            </div>
+            <blockquote>
+              “My new smile feels so natural. I never felt rushed, and I knew exactly what to expect at every step.”
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>Daniel R.</strong>
+              <span>Cosmetic dentistry</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal" data-reveal="fade-up" data-delay="200">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span>
+            </div>
+            <blockquote>
+              “Kind, patient, and wonderful with my little one. We finally found a dentist the whole family feels good about.”
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>Priya K.</strong>
+              <span>Family dentistry</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-footnote reveal" data-reveal="fade-up" data-delay="260">
+          Illustrative reviews, not verified patient testimonials.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact / Appointment Form Section -->
+    <section class="section section-white" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal" data-reveal="fade-up">
+          <span class="section-eyebrow">LET'S MAKE YOU SMILE</span>
+          <h2 class="section-title">A healthier smile starts with a hello.</h2>
+          <p class="section-subtitle">
+            Tell us what works for you. Our care team will confirm your appointment and answer any questions before your visit.
+          </p>
+
+          <ul class="contact-meta-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span>Monday–Friday: 9 AM–7 PM</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+              <span>Saturday: 9 AM–2 PM</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+              <span>Your details stay private and secure.</span>
+            </li>
+          </ul>
+
+          <p class="contact-tagline">New patient? You're in the right place.</p>
+        </div>
+
+        <div class="booking-card reveal" data-reveal="fade-left" data-delay="120">
+          <form id="appointmentForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fullName">Full name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Your phone number" required />
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service</label>
+                <select id="service" name="service">
+                  <option value="General Checkups">General Checkups</option>
+                  <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                  <option value="Invisalign & Orthodontics">Invisalign &amp; Orthodontics</option>
+                  <option value="Dental Implants">Dental Implants</option>
+                  <option value="Teeth Whitening">Teeth Whitening</option>
+                  <option value="Emergency Care">Emergency Care</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="doctor">Preferred doctor</label>
+                <select id="doctor" name="doctor">
+                  <option value="Any available dentist">Any available dentist</option>
+                  <option value="Dr. Maya Patel">Dr. Maya Patel</option>
+                  <option value="Dr. James Wilson">Dr. James Wilson</option>
+                  <option value="Dr. Emily Chen">Dr. Emily Chen</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="preferredDate">Preferred date</label>
+                <input type="date" id="preferredDate" name="preferredDate" required />
+              </div>
+
+              <div class="form-group form-group-half">
+                <label for="timeSlot">Time slot</label>
+                <select id="timeSlot" name="timeSlot">
+                  <option value="Morning · 9 AM–12 PM">Morning · 9 AM–12 PM</option>
+                  <option value="Afternoon · 12 PM–4 PM">Afternoon · 12 PM–4 PM</option>
+                  <option value="Evening · 4 PM–7 PM">Evening · 4 PM–7 PM</option>
+                </select>
+              </div>
+            </div>
+
+            <p class="form-disclaimer">
+              This is a request, not a confirmed booking. Please don't include medical information.
+            </p>
+
+            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+              Request appointment
+            </button>
+
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#top" class="footer-brand">lumina</a>
+        <p class="footer-lead">Thoughtful dentistry. Brighter tomorrows.</p>
+        <p class="footer-note">Sample clinic content — replace before launch.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visit us</h3>
+        <p>Clinic address to be added</p>
+        <p class="footer-emergency">Emergency contact to be added</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Opening hours</h3>
+        <p>Mon–Fri · 9 AM–7 PM</p>
+        <p>Saturday · 9 AM–2 PM</p>
+        <p>Sunday · Closed</p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-map-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <p class="map-title">Find your way to a brighter smile</p>
+          <p class="map-sub">Map location to be added</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Lumina Dental Care. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Service Detail Modal -->
+  <div class="modal-backdrop" id="serviceModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <span class="section-eyebrow" id="modalEyebrow">TREATMENT DETAILS</span>
+      <h3 id="modalTitle">Service Name</h3>
+      <p id="modalDescription" class="modal-desc"></p>
+      <ul id="modalHighlights" class="modal-list"></ul>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="modalBookBtn">Book this service</button>
+        <button type="button" class="btn btn-ghost" id="modalDismissBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
